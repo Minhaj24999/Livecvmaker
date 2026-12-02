@@ -1,0 +1,50 @@
+# Dependencies & Virtual Environments
+node_modules/
+venv/
+backend/venv/
+
+# Build & Deploy Artifacts
+dist/
+frontend/dist/
+/assets_payload.json
+/manifest.json
+.wrangler/
+.vercel/
+.netlify/
+
+# Databases & Local Caches
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & Secret Files (Mandatory Security Rules)
+.env
+.env.*
+*.env
+*secret*
+*secrets*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+credentials.*
+*.token
+local.settings.json
+auth.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
